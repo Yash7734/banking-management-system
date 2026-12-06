@@ -30,3 +30,17 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local database files
+data/
+*.mv.db
+*.trace.db
+*.lock.db
+
+# Environment secrets
+.env
+.env.*
+!.env.exmaple
+
+# Logs
+*.log
